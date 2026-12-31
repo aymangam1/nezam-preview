@@ -88,7 +88,7 @@ body.storyveil-open { overflow: hidden; }
 .storyveil__card.is-on { opacity: 1; visibility: visible; }
 
 .storyveil__card .kicker {
-  color: #16736F;
+  color: #0F172A;
   font-size: 0.74rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -134,15 +134,15 @@ html[lang="ar"] .storyveil__card .kicker {
   margin: 0;
   padding: 0.7rem 1.25rem;
   border-radius: 999px;
-  border: 1px solid rgba(29, 138, 138, 0.55);
+  border: 1px solid rgba(15, 23, 42, 0.55);
   background: #ffffff;
-  color: #16736F;
+  color: #0F172A;
   font: inherit;
   font-size: 0.9rem;
   cursor: pointer;
 }
 
-.storyveil__back:hover { background: rgba(29, 138, 138, 0.1); }
+.storyveil__back:hover { background: rgba(15, 23, 42, 0.1); }
 
 .storyveil__close {
   position: fixed;
@@ -174,7 +174,7 @@ html[lang="ar"] .storyveil__card .kicker {
 .storyveil__bar span {
   display: block;
   height: 100%;
-  background: #1D8A8A;
+  background: #F07829;
   transform: scaleX(0);
   transform-origin: left;
 }
@@ -211,7 +211,7 @@ html[lang="ar"] .storyveil__card .kicker {
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #16736F;
+  color: #0F172A;
 }
 
 .storyveil__nav {
@@ -222,15 +222,15 @@ html[lang="ar"] .storyveil__card .kicker {
   place-items: center;
   padding: 0;
   border-radius: 50%;
-  border: 1px solid rgba(29, 138, 138, 0.42);
+  border: 1px solid rgba(15, 23, 42, 0.42);
   background: #ffffff;
-  color: #16736F;
+  color: #0F172A;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
   transition: opacity 0.25s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
-.storyveil__nav:active { background: rgba(29, 138, 138, 0.12); }
+.storyveil__nav:active { background: rgba(15, 23, 42, 0.12); }
 
 /* Nothing comes before the first step: the button keeps its shape so the rail
    still reads as a control, but loses all colour, so it is plainly off. */
@@ -300,8 +300,8 @@ html[lang="ar"] .storyveil__card .kicker {
 }
 
 @keyframes sv-invite {
-  0%, 55%, 100% { transform: translateY(0); box-shadow: 0 0 0 0 rgba(29, 138, 138, 0); }
-  25% { transform: translateY(3px); box-shadow: 0 0 0 7px rgba(29, 138, 138, 0.12); }
+  0%, 55%, 100% { transform: translateY(0); box-shadow: 0 0 0 0 rgba(15, 23, 42, 0); }
+  25% { transform: translateY(3px); box-shadow: 0 0 0 7px rgba(15, 23, 42, 0.12); }
 }
 
 .storyveil__count {
