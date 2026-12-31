@@ -1,0 +1,24 @@
+name: preview
+on: push
+permissions:
+  contents: write
+jobs:
+  build:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: take the live site source
+        run: |
+          git clone --depth 1 https://github.com/nezzam/website.git /tmp/src
+          rm -rf /tmp/src/.git
+      - name: apply the three changes
+        run: python3 .github/patch.py /tmp/src
+      - name: commit the preview into this repo
+        run: |
+          cp -a /tmp/src/. .
+          git config user.name "preview bot"
+          git config user.email "noreply@nezam.co"
+          git add -A
+          git commit -m "build the preview from nezzam/website" || echo "nothing to commit"
+          git push
