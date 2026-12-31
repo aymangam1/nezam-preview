@@ -80,6 +80,15 @@ html[lang="ar"] .hero__copy .hero__line { margin-top: 0.7rem; line-height: 1.65;
 css.write_text(s, encoding="utf-8")
 print("css patched")
 
+# 3b. the About page's logo-story overlay carries the same accent
+sv = root / "css" / "storyveil.css"
+s = sv.read_text(encoding="utf-8")
+s = s.replace("rgba(29, 138, 138, ", "rgba(15, 23, 42, ")
+s = s.replace("#16736F", "#0F172A")
+s = s.replace("background: #1D8A8A;", "background: #F07829;")
+sv.write_text(s, encoding="utf-8")
+print("storyveil patched")
+
 # 4. the language dictionary keeps the same heading in both languages
 i18n = root / "js" / "i18n.js"
 s = i18n.read_text(encoding="utf-8")
